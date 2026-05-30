@@ -41,7 +41,5 @@
 
 <br>
 
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=happy-yeachan&show_icons=true)  
-
-[![Solved.ac Profile](http://mazassumnida.wtf/api/generate_badge?boj=dus001228)](https://solved.ac/dus001228) ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=happy-yeachan&layout=compact&theme=dark)
+[![Solved.ac Profile](http://mazassumnida.wtf/api/generate_badge?boj=dus001228)](https://solved.ac/dus001228)
 
